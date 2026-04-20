@@ -22,7 +22,7 @@ export default function Home() {
         </div>
 
       {resumes.length > 0 && (
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-3 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-3 md:grid-cols-2 w-full">
           {resumes.map((res) => (
             <ResumeCard key={res.id} resumes={res} />
           ))}
